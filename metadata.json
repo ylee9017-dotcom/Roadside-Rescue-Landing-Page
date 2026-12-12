@@ -1,0 +1,10 @@
+{
+  "name": "Apex Roadside & Towing Co.",
+  "description": "24/7 emergency towing, flatbed recovery, jump starts, lockouts, flat tire changes, and roadside assistance across Austin, TX and surrounding counties. Average 18-minute arrival.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

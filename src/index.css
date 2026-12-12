@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-dark: #0D0F12;
+    --bg-surface: #13171F;
+    --bg-surface-elevated: #1A202C;
+    --border-subtle: rgba(255, 255, 255, 0.09);
+    --border-accent: rgba(255, 180, 0, 0.28);
+    --safety-amber: #FFB400;
+    --safety-amber-hover: #E5A200;
+    --emergency-red: #E5322D;
+    --emergency-red-hover: #C92420;
+    font-family: 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  body {
+    background-color: #0D0F12;
+    color: #F1F5F9;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: 'Oswald', system-ui, sans-serif;
+    letter-spacing: 0.015em;
+    text-transform: uppercase;
+  }
+}
+
+/* Subtle safety hazard-stripe pattern accent */
+.hazard-stripe-bar {
+  background: repeating-linear-gradient(
+    -45deg,
+    #FFB400,
+    #FFB400 12px,
+    #0D0F12 12px,
+    #0D0F12 24px
+  );
+}
+
+.hazard-stripe-subtle {
+  background: repeating-linear-gradient(
+    -45deg,
+    rgba(255, 180, 0, 0.08),
+    rgba(255, 180, 0, 0.08) 10px,
+    transparent 10px,
+    transparent 20px
+  );
+}
+
+/* Custom focus ring */
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 2px solid #FFB400;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
